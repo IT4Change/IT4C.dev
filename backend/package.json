@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@jest/globals": "^30.5.2",
-    "eslint": "^10.15.0",
-    "eslint-config-it4c": "^0.14.1",
+    "eslint": "^10.16.0",
+    "eslint-config-it4c": "^0.15.0",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.15",
     "tsup": "^9.0.0",
@@ -30,10 +30,10 @@
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@fastify/type-provider-typebox": "^6.3.0",
+    "@fastify/type-provider-typebox": "^6.3.1",
     "@types/nodemailer": "^8.0.2",
     "fastify": "^5.12.8",
-    "nodemailer": "^10.6.0",
+    "nodemailer": "^10.6.6",
     "ts-dotenv": "^0.9.1"
   },
   "imports": {
