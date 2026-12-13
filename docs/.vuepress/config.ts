@@ -19,7 +19,8 @@ export default defineUserConfig({
       // them unbundled during SSR:
       // - @vuepress/search-helper (plugin-slimsearch rc.137): .css imports break
       // - @vuepress/theme-helper (theme-hope rc.112): pulls in @vuepress/client
-      //   unbundled, which cannot resolve the @internal/* alias
+      //   unbundled, which cannot resolve the @internal/* alias, see
+      //   https://github.com/vuepress-theme-hope/vuepress-theme-hope/issues/5555
       ssr: { noExternal: ['@vuepress/search-helper', '@vuepress/theme-helper'] },
       // version shown in the footer, bumped by release-please
       define: {
