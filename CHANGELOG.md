@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.1.4](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.3...it4c.dev-v1.1.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* **other:** bundle @vuepress/theme-helper in SSR build ([#857](https://github.com/IT4Change/IT4C.dev/issues/857)) ([7411945](https://github.com/IT4Change/IT4C.dev/commit/7411945de56c6d3c5d9e6e3a36bf305eb76bd6cc))
+
+
+### Build System & Dependencies
+
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 ([#849](https://github.com/IT4Change/IT4C.dev/issues/849)) ([137936c](https://github.com/IT4Change/IT4C.dev/commit/137936c333899a8d38abd472d68b1cfa280711cb))
+* **deps-dev:** bump eslint from 10.15.0 to 10.16.0 in /backend ([#847](https://github.com/IT4Change/IT4C.dev/issues/847)) ([0fa18bb](https://github.com/IT4Change/IT4C.dev/commit/0fa18bb8cb9d15225586108ecaf0e3a91fa7b544))
+* **deps-dev:** bump eslint-config-it4c from 0.14.1 to 0.15.0 ([#845](https://github.com/IT4Change/IT4C.dev/issues/845)) ([9a5b33f](https://github.com/IT4Change/IT4C.dev/commit/9a5b33fc1e7325a52443197964b859bdc5076a8a))
+* **deps-dev:** bump eslint-config-it4c in /backend ([#842](https://github.com/IT4Change/IT4C.dev/issues/842)) ([9042f90](https://github.com/IT4Change/IT4C.dev/commit/9042f90064161c3043fb660d160590d9312d199e))
+* **deps-dev:** bump sass-embedded from 1.108.2 to 1.109.0 ([#853](https://github.com/IT4Change/IT4C.dev/issues/853)) ([497cbf0](https://github.com/IT4Change/IT4C.dev/commit/497cbf071e1d8c9145f2b61033d06f3c3d4ce3f7))
+* **deps-dev:** bump the linting group with 2 updates ([#844](https://github.com/IT4Change/IT4C.dev/issues/844)) ([1fb0922](https://github.com/IT4Change/IT4C.dev/commit/1fb0922736c718e463ff818447a80186e7865c1a))
+* **deps-dev:** bump the vuepress group across 1 directory with 4 updates ([#846](https://github.com/IT4Change/IT4C.dev/issues/846)) ([364080b](https://github.com/IT4Change/IT4C.dev/commit/364080b58e5a73354d6a19598065aac9d9efaf20))
+* **deps-dev:** bump vue-tsc from 3.3.14 to 3.4.1 ([#855](https://github.com/IT4Change/IT4C.dev/issues/855)) ([e7cb9ac](https://github.com/IT4Change/IT4C.dev/commit/e7cb9acd25a35d5a284f144bdc793cc4a5dbc86b))
+* **deps:** bump @fastify/type-provider-typebox in /backend ([#852](https://github.com/IT4Change/IT4C.dev/issues/852)) ([b141d14](https://github.com/IT4Change/IT4C.dev/commit/b141d14a16a04350e31bedc9a5292e37705eecdd))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#851](https://github.com/IT4Change/IT4C.dev/issues/851)) ([97e3492](https://github.com/IT4Change/IT4C.dev/commit/97e349207268599a038d0e566d204478df7aa0b1))
+* **deps:** bump nodemailer from 10.6.0 to 10.6.5 in /backend ([#854](https://github.com/IT4Change/IT4C.dev/issues/854)) ([fc83114](https://github.com/IT4Change/IT4C.dev/commit/fc8311463620092cd9bcf780d43209e6073874eb))
+
 ## [1.1.3](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.2...it4c.dev-v1.1.3) (2026-11-22)
 
 
