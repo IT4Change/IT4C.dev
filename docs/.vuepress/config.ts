@@ -15,9 +15,12 @@ export default defineUserConfig({
   bundler: viteBundler({
     viteOptions: {
       plugins: [tailwindcss()],
-      // @vuepress/plugin-slimsearch (rc.137) does not mark @vuepress/search-helper
-      // as ssr.noExternal, so Node tries to import its .css files during SSR.
-      ssr: { noExternal: ['@vuepress/search-helper'] },
+      // Packages that upstream fails to mark as ssr.noExternal, so Node imports
+      // them unbundled during SSR:
+      // - @vuepress/search-helper (plugin-slimsearch rc.137): .css imports break
+      // - @vuepress/theme-helper (theme-hope rc.112): pulls in @vuepress/client
+      //   unbundled, which cannot resolve the @internal/* alias
+      ssr: { noExternal: ['@vuepress/search-helper', '@vuepress/theme-helper'] },
       // version shown in the footer, bumped by release-please
       define: {
         __APP_VERSION__: JSON.stringify(pkg.version),
