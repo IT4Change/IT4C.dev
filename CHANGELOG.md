@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.5](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.4...it4c.dev-v1.1.5) (2026-12-19)
+
+
+### Build System & Dependencies
+
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 ([#864](https://github.com/IT4Change/IT4C.dev/issues/864)) ([856b68e](https://github.com/IT4Change/IT4C.dev/commit/856b68e1b3eaca2ed057affc68785d3e64cf045c))
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 in /backend ([#859](https://github.com/IT4Change/IT4C.dev/issues/859)) ([8a2c3d4](https://github.com/IT4Change/IT4C.dev/commit/8a2c3d4981e9d6816e16b881c76cf09b822fbfdc))
+* **deps-dev:** bump textlint-rule-period-in-list-item ([#858](https://github.com/IT4Change/IT4C.dev/issues/858)) ([3356772](https://github.com/IT4Change/IT4C.dev/commit/3356772e3a24a59546f756794b6d2ea7640cb650))
+* **deps-dev:** bump tsx from 4.23.15 to 4.23.16 in /backend ([#860](https://github.com/IT4Change/IT4C.dev/issues/860)) ([12604c2](https://github.com/IT4Change/IT4C.dev/commit/12604c2e097d99a6ed7efb76f0c81c264ac1a0ab))
+* **deps-dev:** bump vue-tsc from 3.4.1 to 3.4.2 ([#861](https://github.com/IT4Change/IT4C.dev/issues/861)) ([abb4ad4](https://github.com/IT4Change/IT4C.dev/commit/abb4ad4b14b75a650be8c21bb4438cac082533dc))
+* **deps:** bump fastify from 5.12.8 to 5.12.10 in /backend ([#862](https://github.com/IT4Change/IT4C.dev/issues/862)) ([bf0a4d6](https://github.com/IT4Change/IT4C.dev/commit/bf0a4d62459b898244cae7a5437a969d2a441729))
+* **deps:** bump nodemailer from 10.6.6 to 10.6.7 in /backend ([#863](https://github.com/IT4Change/IT4C.dev/issues/863)) ([cf1cecf](https://github.com/IT4Change/IT4C.dev/commit/cf1cecf6a9031430e05a90ff798f80c00f374980))
+
 ## [1.1.4](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.3...it4c.dev-v1.1.4) (2026-12-13)
 
 
