@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.6](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.5...it4c.dev-v1.1.6) (2026-12-28)
+
+
+### Build System & Dependencies
+
+* **backend:** bump eslint-config-it4c from 0.15.0 to 0.16.1 ([#867](https://github.com/IT4Change/IT4C.dev/issues/867)) ([c01bb79](https://github.com/IT4Change/IT4C.dev/commit/c01bb7983ba5b71abba5b09535aa3886e3e8b5fb))
+* **deps-dev:** bump eslint-config-it4c from 0.15.0 to 0.16.0 ([#874](https://github.com/IT4Change/IT4C.dev/issues/874)) ([beb4a7e](https://github.com/IT4Change/IT4C.dev/commit/beb4a7ee953741e97779e979c5feaac2fea61504))
+* **deps-dev:** bump textlint ([#868](https://github.com/IT4Change/IT4C.dev/issues/868)) ([be5f393](https://github.com/IT4Change/IT4C.dev/commit/be5f393290e0ff92f305fbc430d3c6a1ac2f0755))
+* **deps-dev:** bump vue-tsc from 3.4.2 to 3.4.4 ([#872](https://github.com/IT4Change/IT4C.dev/issues/872)) ([5b1327e](https://github.com/IT4Change/IT4C.dev/commit/5b1327e21fc18fb008980f71aa6c865b06e46547))
+* **deps:** bump nodemailer from 10.6.7 to 11.1.0 in /backend ([#870](https://github.com/IT4Change/IT4C.dev/issues/870)) ([c3f75c4](https://github.com/IT4Change/IT4C.dev/commit/c3f75c4f6fe8bf31d5def0f86a38e6244f110bd1))
+
 ## [1.1.5](https://github.com/IT4Change/IT4C.dev/compare/it4c.dev-v1.1.4...it4c.dev-v1.1.5) (2026-12-19)
 
 
