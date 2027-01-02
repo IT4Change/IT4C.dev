@@ -48,7 +48,7 @@
     "textlint-rule-period-in-list-item": "^2.0.0",
     "textlint-rule-write-good": "^2.0.0",
     "typescript": "~6.0",
-    "vue-tsc": "^3.4.4",
+    "vue-tsc": "^3.4.5",
     "vuepress": "^2.0.0-rc.33",
     "vuepress-plugin-imagemin": "^0.1.2",
     "vuepress-theme-hope": "^2.0.0-rc.112"
