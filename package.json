@@ -29,7 +29,7 @@
     "@vuepress/bundler-vite": "^2.0.0-rc.33",
     "@vuepress/plugin-slimsearch": "^2.0.0-rc.144",
     "eslint": "^10.17.0",
-    "eslint-config-it4c": "^0.16.1",
+    "eslint-config-it4c": "^0.17.0",
     "http-server": "^14.1.1",
     "sass-embedded": "^1.109.0",
     "tailwindcss": "^4.3.3",
